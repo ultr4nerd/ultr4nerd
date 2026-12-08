@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-08T05:09:16+00:00",
+ "fetched_at": "2026-12-08T16:52:09+00:00",
  "track": {
   "title": "Rojo Profundo",
   "artist": "Dillom",
   "album": "Rojo Profundo",
   "url": "https://open.spotify.com/track/23uZ2cVSSecPQBhKtU9xSY",
-  "is_playing": false,
-  "played_at": "2026-12-07T16:27:13.634Z",
+  "is_playing": true,
+  "played_at": null,
   "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAAAKUlEQVR42mM8w4AKmBhIBow8VDBj1B2j7hh1x6g7Rt0x6o5Rd4wYdwAAYiIN4ea8qFcAAAAASUVORK5CYII="
  }
 }

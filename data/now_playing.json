@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-18T23:22:13+00:00",
+ "fetched_at": "2026-12-19T00:37:18+00:00",
  "track": {
   "title": "Diskotéka Avantgarde",
   "artist": "Brutalismus 3000",
   "album": "Amore Hardcore",
   "url": "https://open.spotify.com/track/3qPiw3yBxMHmir34UpfD6g",
-  "is_playing": false,
-  "played_at": "2026-12-17T17:56:45.561Z",
+  "is_playing": true,
+  "played_at": null,
   "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAABCElEQVR42t2TS27DMAxEXzpd+ioFCPgCOroPYKEEchUvS6QLN64DSFYgL1pEG/2I4ROHutx4HG+8+kE6irg8U49l4ZzG+8qxDBNAmno1lgEWgKH7Lf/rIJ2o6a8pqaLxSQiIunPjtswoxkLE17b0pkaAj0WO7b6p4QGyv+fICtHPsRZegQoRs3amVDXCkeGA1XxxsEOOcLsaASc4MsLIIlThcAA75ODeiEWOVq+vHALMQ1HpD9/tragRbiDI5qZODg+F4OMaoBKHtzUCN0SAM/Zx+L2mKnPM1uYIcANl82JEk4NRAuBn6vQ2wLH6j3rUSFOJY8WoZ3mOY/1tXumgeceQoMAhNbJ8AynXbnEGe2MdAAAAAElFTkSuQmCC"
  }
 }

@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-20T00:38:53+00:00",
+ "fetched_at": "2026-12-20T01:22:04+00:00",
  "track": {
-  "title": "Sunrise",
-  "artist": "Simply Red",
-  "album": "Sunrise",
-  "url": "https://open.spotify.com/track/0jGVEPscW8KmqktoHqv2Pa",
-  "is_playing": true,
-  "played_at": null,
-  "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAABnklEQVR42p2VQWrkMBBFX6eyCWhILhKoIO+jA8xx5wBaZBOQaUGfI9AhWrbwLNTdSUhJYsYLY0Px/fR/VXmX+H7d8M/Xbqqx88A6rDjlmYZCHlckqZOzeNHJV+Z+6Pmuqvq/GsCzP044PDUP/ZD4cHq6vGdLQ+qyrUMOARlz6EvY11ku8haGZ1lwcdpjOvajED67xPRjnWuEGYcCcvHE1NAXQhr6ISv4OuKQ98C+jjgEwJ9B7B4r4GZ+oFmHuUD8TexUXAdKAKpYGoUQA5C6HPlbvpbGcn5s4Qw4EKAONaKbcbRsDI1ybeJk5yJfV4mI9DWi6+byacdBq8mxEENzI8TxTvaKNzliaBrJtyXyswLQDMiJp8OjXeH+BHBybMv7ptemyLZ9YHHcxvDKAkngLnU4WjLPkfJLza+4lAC337ZTcikZFdIWu+9zOFgg3vc4oK1z/LYdQfUnqYuUANwfqbckq0+hAojCijx2dhBE56l5SYP/nCjUjNizv1ympQRnzYtcOXLtaJRwnbjB/gAPlYP2Ndq0FGfMi3ydFoPjLz9GmVaxDZrfAAAAAElFTkSuQmCC"
+  "title": "Music On The Radio",
+  "artist": "Empire Of The Sun",
+  "album": "Ask That God",
+  "url": "https://open.spotify.com/track/6FNpgPgWAxrtH6uYwDAOmU",
+  "is_playing": false,
+  "played_at": "2026-12-20T01:03:47.045Z",
+  "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAAB8klEQVR42p2VwYobMQyGv9R7dMlCn6Mg8B5bNq/Zhyl4oUcPNuRFtswcJdTDTNK0YyelPllj8fuT5JEOhXUJAeDtA3+tw3YeADJ83HtcNAgIMI001uPIMt3RkBGHNKRtmA84CELXY8MAgdi95bdGAuxHh+Ma7L9x2PPeIwC2gUR+tnsaEsDaI47eLTccyJDjUv+42EOOt7j3SLdWObDzePrGTUImhhpNACbYa6Cq6l5UVRUoI4182iToxxLA4AUYc9hZpvXDnqMU1aJaNK/mQMMCWOtrHCogdrZgL8SFuzmdBhzu7u6luCu5yzFzypwsAO1z63H4ekOQhrGc9hxPL0SWdW9NWEYc68qlzwGnzfj+yYaxaKnuWsi9fMTlsrezjfOhtbrrq+Y9B7PPc0pzCilJepeRRvVaj67upcuxpqMJduz9t9d8aHV319zPx5aQmJdO/7ho1OJe3b37xuKFI3a75ZWjbKXpvg/IJwt3OMrRvZbidaCR4lsQaAiRbl93piAwbQOmQzrPEtKcSCm9zvPcrUuO1WspWkYcTATBAkSWzgTCNWd3zWON2Z6RgG19/WsnFnsqkCZSk/6MSna2gNj5y0JcsG4spbjmrUDvwx7U2DYdjiZAkyYNsOVBT+5OZDeAYKvZ/kuj/GmPNFbMfiy/APsJXmowMFDlAAAAAElFTkSuQmCC"
  }
 }

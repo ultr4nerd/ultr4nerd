@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-20T01:22:04+00:00",
+ "fetched_at": "2026-12-20T02:24:20+00:00",
  "track": {
-  "title": "Music On The Radio",
-  "artist": "Empire Of The Sun",
-  "album": "Ask That God",
-  "url": "https://open.spotify.com/track/6FNpgPgWAxrtH6uYwDAOmU",
-  "is_playing": false,
-  "played_at": "2026-12-20T01:03:47.045Z",
-  "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAAB8klEQVR42p2VwYobMQyGv9R7dMlCn6Mg8B5bNq/Zhyl4oUcPNuRFtswcJdTDTNK0YyelPllj8fuT5JEOhXUJAeDtA3+tw3YeADJ83HtcNAgIMI001uPIMt3RkBGHNKRtmA84CELXY8MAgdi95bdGAuxHh+Ma7L9x2PPeIwC2gUR+tnsaEsDaI47eLTccyJDjUv+42EOOt7j3SLdWObDzePrGTUImhhpNACbYa6Cq6l5UVRUoI4182iToxxLA4AUYc9hZpvXDnqMU1aJaNK/mQMMCWOtrHCogdrZgL8SFuzmdBhzu7u6luCu5yzFzypwsAO1z63H4ekOQhrGc9hxPL0SWdW9NWEYc68qlzwGnzfj+yYaxaKnuWsi9fMTlsrezjfOhtbrrq+Y9B7PPc0pzCilJepeRRvVaj67upcuxpqMJduz9t9d8aHV319zPx5aQmJdO/7ho1OJe3b37xuKFI3a75ZWjbKXpvg/IJwt3OMrRvZbidaCR4lsQaAiRbl93piAwbQOmQzrPEtKcSCm9zvPcrUuO1WspWkYcTATBAkSWzgTCNWd3zWON2Z6RgG19/WsnFnsqkCZSk/6MSna2gNj5y0JcsG4spbjmrUDvwx7U2DYdjiZAkyYNsOVBT+5OZDeAYKvZ/kuj/GmPNFbMfiy/APsJXmowMFDlAAAAAElFTkSuQmCC"
+  "title": "Go Again",
+  "artist": "Roger Sanchez, HUGEL",
+  "album": "Go Again",
+  "url": "https://open.spotify.com/track/1UX8fLMyjf4keyBNNg2dd7",
+  "is_playing": true,
+  "played_at": null,
+  "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAACHklEQVR42p2Vy2odMQyGv1N3qTKFvkK3BcNkecCGbAN9lbxCH6ygQJc+eKDbvkLhBLzUoC5yaULkpNSLQQbxj/Tp4kPj+XlHdDI5Q86hx+HfNF4/rVmzu4+ZWQs0iq9OOhdP51JK8JfmzXvrZr2bu7/UOFCG/NiXzPiVGXITabh7c3d3D+M4sOrH84cy0IrcLjf/zyOtibTGHq1799bNrdssDmScktWx/f4KUS7Wvbfu1ruVCQ/YbtMRYMqjGzwAiTRS3r5spMz+M+9sLz1EqUMGjaoTHmlNrLCSclnj2rqhqq6Y+4THvgHriVVmuRgdDHrYH+8vCnBNumS5JqotrXtX09Qwn/QpZCDl1XOezUvVOkQvz6d4oihaud3yMvatxLX17t0wNzWb8ZCbcrPKOK0y9MNLDfHuKoqJLh7nkgokAJaSS5zLAKCqTGqb8z2SOzPIZTFEVAWkWZNwbk+kHWAFTlGvN1VRVCkxj5z2DfIGpOMINXqjcTe93VrAI6X8187rhIdctFFRJOSRU4aU7jVyxEMaCAqwNJEgDh6RklLItDXUUEClRbmQSQ8acV2kIfJoB3V56I1HO+RxoRUArS3k8fSykuN9Wsf9bfn+1vsyrcvVvUZjEkd++t7FGpXXNJ7xmM3+oAJKncSR39ZIO1UZVWvf4/0B22fkWz1/OqKHmOkQBlWvdDK3z0LKUX9IAziCSpNoBz083YN40/0BgqFBewT5gPkAAAAASUVORK5CYII="
  }
 }

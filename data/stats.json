@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:22:11+00:00",
+ "generated_at": "2026-12-27T00:41:47+00:00",
  "user": {
   "login": "ultr4nerd",
   "name": "Mauricio Chavez",
@@ -18,24 +18,14 @@
   "repos_public": 106
  },
  "streak": {
-  "current": 1,
-  "current_start": "2026-12-26",
-  "current_end": "2026-12-26",
+  "current": 0,
+  "current_start": null,
+  "current_end": null,
   "longest": 26,
   "longest_start": "2026-09-28",
   "longest_end": "2026-10-23"
  },
  "weeks": [
-  [
-   [
-    "2025-12-26",
-    0
-   ],
-   [
-    "2025-12-27",
-    0
-   ]
-  ],
   [
    [
     "2025-12-28",
@@ -1595,10 +1585,16 @@
     "2026-12-26",
     1
    ]
+  ],
+  [
+   [
+    "2026-12-27",
+    0
+   ]
   ]
  ],
  "best_week": 369,
- "this_week": 227,
+ "this_week": 0,
  "languages": [
   {
    "name": "TypeScript",

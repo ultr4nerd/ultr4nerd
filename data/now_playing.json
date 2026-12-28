@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-28T03:28:00+00:00",
+ "fetched_at": "2026-12-28T04:28:12+00:00",
  "track": {
   "title": "FUNK & TOWN",
   "artist": "im Baby Milk, Charles Now",
   "album": "FUNK & TOWN",
   "url": "https://open.spotify.com/track/0k2D7FT5wxLdClX3TgjEmg",
-  "is_playing": true,
-  "played_at": null,
+  "is_playing": false,
+  "played_at": "2026-12-28T03:28:54.983Z",
   "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAAA3klEQVR42u2TQWqEQBBF33RtC7xKgdvA9NE/ZNvgVTyAwVk4nUxItwMayCLzVbTg9edXFcJLL/0f+f09FCC1CKsf0SOKGAS4Lx0iYrOxiDbhLlwAk9qEGRDcjbo5Ji24UJsA7H2+Mhr9HMzrgsqkfo7RZqw3DwmGVULqJQ0Y5zrbpoeDlrqf1LYgolbtXmAtex7Yw/OTSFA+tJ33bi8Aw14v2272kgLw9pTwp8Se9HhJ6cTPUssDHhcBZARkkQ/l+AVdBFkZ0ImZ+vfi4F5qBAQn5uGfedLh01/3H+W4AfyYOrVBDycAAAAAAElFTkSuQmCC"
  }
 }

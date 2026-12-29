@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-29T19:22:54+00:00",
+ "fetched_at": "2026-12-29T20:23:46+00:00",
  "track": {
-  "title": "La culebra",
-  "artist": "Banda Machos",
-  "album": "16 Reales hits",
-  "url": "https://open.spotify.com/track/3RqQrOBQkraszNm11qGTEP",
-  "is_playing": true,
-  "played_at": null,
-  "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAAB60lEQVR42q2VQWpcMRBE36SyMbTBF/nQoK0hAl/Lh8hhDFkZBBMIAQ0I5hwGD/zlb5LFn3HsjDQ2IdoJilapuqt6U3l7Pv11ZwOaaCkA9REG5eWmOEeAuwQoSVLSeY3qtFfw1uGRWiQIAaHo1LBvV7lc/IuII0cNEHW2d/UAXGuhgR7lAzU0sccBWo/HSYgh4khDodErVnJ5LUinLwBSSpKSpCEPnLU/Iz1A0DzUn4/ZVh65jHjo9JDGPPKD+Y8rbyMemtBubU2HB2Zm1WpdqtVqtXZ5uBBOEj0enyvz/aPNRv5584D1/RIOiv1T3k9dPcrdYy4odLi9KQxrCBpO686pwmmaaP79totAeOw9FOwn+jxEMNt8/zUXb72+KEk4OC7v+JZafpWlLmX7XJaldDTdQAoFLe30dNeec4fHlvCWywx8ad38SPIkoaTkqTsfLnaaGul6e7jt+sXFTh6iEU4vP+ZlH3l7sKxgttKbD0foOK7q6rFgBatWAKsDz51MM3SlAVbskm8vnc1Hch1ATqwZ00XYXBU65JKHnsOBaIMsfJfH/zgbhLejnhfz9Kh7P09TKJorWiK6iNeLLo8815xVUJr/435Jp1TfDXL9vd5qzesXQc4Rxd4SGe85RRvtSt6s2+GM/Qn3M8Rv+/27sJgN5OEAAAAASUVORK5CYII="
+  "title": "Payaso de rodeo",
+  "artist": "Caballo Dorado",
+  "album": "Payaso de rodeo",
+  "url": "https://open.spotify.com/track/0EVcfyLGhkvm2RMXMWI456",
+  "is_playing": false,
+  "played_at": "2026-12-29T19:30:35.057Z",
+  "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAAB4ElEQVR42p2VwWobMRCGv3R6HHBeZGGKfNzQhV79uL4GBPZRiwf8HIWG6GiRHjaNk3pkjHVawc+vb+aflR4KX9e3//Y8gMmnfbtUaEZoJnhPAYIB4Ab4pWLhMHCwWzgChZL/fQvmIQdi7xvdbraXiqwsBzWEJrFHArKuofyIFEoGMTdvMnhcy8JR1tA88sgKJk2Y+7ksPc2Pg4N5yDFlaQATkEMOEnjr9jSjGA4VrUoNc0Fobt7PBZZopqoRxxKZnMOL+lFRACqweolrwQD/8whpvsIxLV4xx9V15qhA1I+PIqzXU1QVLUWLKqpa7uOg6kLROeVM0J2g1e/vS08Xn3s8slLRyhWOxcZg11MoOmo5lXJQtOdhjCmnXerNKYz7ETgO1XseP+XNXtPOrEeqq9Ph7XA6aNE75wO0gppX0EpnTiHpC460SKFk1qzy+y3U9RBrAnlT434AKwZx86HPISPbTc1Pvf8WyL+epUUct/Xj+gTd4KFA1etv1OeBnS2aU9vrugCJxn4MPCxPOAZCfnIL37m6gV3DZJY2hXehSyPhmFuUbQGommZpVS2sxRzsaDCb4EPEMZGZdrQpE+diIEgSQCRZxFHVHMOpo0e3JeYyHAehyfw6he/+l22e7sj2L6XlsvE664iOAAAAAElFTkSuQmCC"
  }
 }

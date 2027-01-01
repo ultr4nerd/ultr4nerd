@@ -1,12 +1,12 @@
 {
- "fetched_at": "2027-01-01T08:25:33+00:00",
+ "fetched_at": "2027-01-01T09:24:40+00:00",
  "track": {
-  "title": "Miedo",
-  "artist": "Pepe Aguilar",
-  "album": "No Soy de Nadie",
-  "url": "https://open.spotify.com/track/4X3lczz7qoWrQ87By59sPu",
-  "is_playing": false,
-  "played_at": "2027-01-01T05:30:59.612Z",
-  "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAAB4ElEQVR42o2VwYrdMAxFz1RdCvolAwJvBxrotp/7PsDQLh0q6I8U6mWEu3CmfW3kNzWEkCCurq6k66fB/Qne8c95KtTt/sc1YgAOGI6BZxh/jvYUIyRAgEACVhh6204614gGIAbsjzGA/gDDQAIAtyVGX+vR5ruE7IsIAeCFrv0xBoYvIkz+/rHGWEdMwcXwAJBHGB3YaoJxFnsSvWZBFUBba2hTbSsMBOItPWaWpC/2CvGfekgkfQlAmFBp9xsYXsKXWUoIU4wSQt2uEdrnDH4JWezLydDctOPZVlaUrv3FoSv0q+pg98Ws9NjoWue8L/vyGyXF6HyIslbdvIDe2M71vTJtY4wxWkMrKHqNkI8FymtNWZaqHV58u22tb7S0L8guFk4JLwsfC98qIISkEf1zd8yXmjLGGO04xhijjXEcV4yfCn2bplrZFn7K6ankPqZdZ98feTIh88ki3neYPTn9/Yrxzdjl1dX3zB3ufR23JQ9HLNyEeIgRktey3319+pHdLx4gxg5Qkgk674bn788+B2nFI6Qy1yLBmPYwm79Lti8FcFO6W3rP0Y5xHG1OyRjjSHmEUCeJmvKgb02wHTEnU13MQ4z9JLvSA/uqgDwnHnTxktTXVYBaqTXL8vb5BQ3E08KC15gSAAAAAElFTkSuQmCC"
+  "title": "La Cita",
+  "artist": "Galy Galiano",
+  "album": "Solo Salsa",
+  "url": "https://open.spotify.com/track/0XQzw53uo8V4GErre45Az1",
+  "is_playing": true,
+  "played_at": null,
+  "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAABzElEQVR42oXVwYrbMBDG8f92chSkLxKYIl+LBbnmYfoofZhcF1TI0WYH8hyFDeiYgR7ibtmuRuuTbYbRj29k62nh7VIwvvDf9aTy/sXHigVAFEzNuxWiQOJ8ghb32FZatVuRAVKrqYx6kA01nNgB1NOwhyh+1ZXYQYXPethBLHLAJkkXNbTbQ0EAHIsdVE4tnougGGq6Dhx+RVPrr7JAdvmVyE6/4jG1lb/ZBg6fSPIseOhw23ZRnMcunU+vkQPhrYdL6Dj+tmN1iR2YGmOH6ZXDyAHUr5EjVQRQv8IgDwAbOgS3NsM6cDjXscNp+8jBNtX1k7mI3Zh9mMcKeeg4WCv7GjgEBcwRDfepgrU01b3GeTgGzOfvSN/h5VyWKUntOQDJWUQU9iIigeNCqakljfNYUbjCgX4eMLH8+Hns5wFIVlCVWYTQsWNpCWKHG9kcsoeOVpZCnV5ih4gimRzlgV7K3ab77t51oI88THTNLt53yDde/Fhv+9AxA+R55NixtNkDh5qK2+Oh71hAbifa/nliIXCwHSASO5hYoNRgLiYHU1NhFY0cUGqhvfTPl38QZOSAUss59f/aajy2DuT+V7lQ2nafauR4Z/pQ8QdzJ9mymJkGYwAAAABJRU5ErkJggg=="
  }
 }

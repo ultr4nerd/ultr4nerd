@@ -1,12 +1,12 @@
 {
- "fetched_at": "2027-01-01T15:22:52+00:00",
+ "fetched_at": "2027-01-01T16:23:26+00:00",
  "track": {
   "title": "Morning Coffee",
   "artist": "GUDFELLA, Jitwam",
   "album": "Morning Coffee",
   "url": "https://open.spotify.com/track/0U62uEAcEBfWab5CyQLaEg",
   "is_playing": false,
-  "played_at": null,
+  "played_at": "2027-01-01T14:45:55.859Z",
   "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAABxklEQVR42p2VvYobMRSFv/FNKfBLBLYKHND0EWwbyAvtY7k1TJFSBkGqVHmGgGAbi02hmf2Jr8YQNSODfObTuefemTIf14F/V9S66U/dnJhyWvY1JkxAQRfA1ByNSqCSwgIQb0+g9xtFj2Ned3l0l7trypVQAcJIQ/AVwFYklyNUICz3ODR0LNc3Bv+ECiCjGTSKz8HxvFdbADMzixbjkCOodNoy5LCGNWFtxPFalH0/ZFj0OcK8EKjBGvLe0vkE2AX5dckzZEhLTdnlsLg+wXw/0KcFUjh1Vw6jqgozk6/xeJ4hLMx55IdpK44gehrpBGkBjl8KD7/2sm6MNOoW0sczNRzcf1o0ixGi3N7fLtF9+ebUJdJ+CmhlND8ASHX9PeAQQOx952t8LnDUn99qP54cjj6CtiQPNGpibV7Pjw9zaJAP2C7iakzijWPsR007Gq/Dp3ftiANB6TgDjtKjdtmrC8BzS0M/3luzpzHgAEmALAqLvsb2gUmn7+fqZwygNMB0udUgv7xcr9ec8zUv4Ur2c9qTNvTD2gZSk3+X+98XlX0/Jlnb9uWup/OoX8zWttnLByqo1MTi56OoaBvu7HIApP/w4y/iCaBw8BFx8QAAAABJRU5ErkJggg=="
  }
 }

@@ -1,12 +1,12 @@
 {
- "fetched_at": "2027-01-01T10:23:01+00:00",
+ "fetched_at": "2027-01-01T11:22:53+00:00",
  "track": {
   "title": "The Emperor",
   "artist": "Hans Zimmer",
   "album": "Dune: Part Three (Original Motion Picture Soundtrack)",
   "url": "https://open.spotify.com/track/4AUGX8ytNinrJBioPOay9t",
-  "is_playing": true,
-  "played_at": null,
+  "is_playing": false,
+  "played_at": "2027-01-01T10:30:55.560Z",
   "cover_1bit": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAQAAAADrRVxmAAABlklEQVR42uWUQYrjMBBFX6Lthz7JgEBZDkQHmOPOAbTIspr2UQaspY1mIcd0t0vJkO0IWxbm8/3qq6xT4+s48z+8yJDJ5IOC1sfysS2Gij/XNs9za/NBcdoyfQ9xwHG6FoDL9LOQXcX2FVvakCO11tqc2rW11trchhzjPE4JlZ5HAS4ae6xh6GE1P/7KxxrWwPqQY4rAtAZ+TGlajwp7WgsRYIowpfcYeOKRi5M6ECAQQ38ePYqo2cil5iJ350KEFIkQiZF0VFjBDBUMqcjOI4x97dZSBVUXrIp69IjEnYPokcrMTDLJeDPk9Bik+yJAOHIsN1FVf/EbUbNbS4R0n4PPgYy3ggzMy5R7HD0Xf2/jLZdOUZ0/u/fHncLPQ0K2XV4e8dvuOBwVUVG8ZavZqttjqbdIt3MUMgOZEMjt05D41CCOwszADNRTPbsQe0G+B6ACAplP+i/DynYz8vhC4ikMkAxAriI8OR16AVaWpUBxFenbHg/zkIF4PY8exDa/6KG9pkceITzItJ/8hT6fX8fYVy94/AVEBLXq8D6/4gAAAABJRU5ErkJggg=="
  }
 }
